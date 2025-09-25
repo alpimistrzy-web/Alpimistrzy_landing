@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build:netlify"
+  publish = "out"
+
+[[redirects]]
+  from = "/kontakt"
+  to = "/thanks"
+  status = 303
+  force = false
